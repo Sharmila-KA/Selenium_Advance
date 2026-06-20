@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-31T09:20:59 IST" name="Default suite" finished-at="2026-05-31T09:21:22 IST" duration-ms="23210">
+    <groups>
+    </groups>
+    <test started-at="2026-05-31T09:20:59 IST" name="Default test" finished-at="2026-05-31T09:21:22 IST" duration-ms="23210">
+      <class name="com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot">
+        <test-method is-config="true" signature="BeforeSuite()[pri:0, instance:com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot@f5958c9]" started-at="2026-05-31T09:20:59 IST" name="BeforeSuite" finished-at="2026-05-31T09:20:59 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeSuite -->
+        <test-method is-config="true" signature="BeforeTest()[pri:0, instance:com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot@f5958c9]" started-at="2026-05-31T09:20:59 IST" name="BeforeTest" finished-at="2026-05-31T09:20:59 IST" duration-ms="473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeTest -->
+        <test-method is-config="true" signature="BeforeClass()[pri:0, instance:com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot@f5958c9]" started-at="2026-05-31T09:20:59 IST" name="BeforeClass" finished-at="2026-05-31T09:21:07 IST" duration-ms="7626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeClass -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot@f5958c9]" started-at="2026-05-31T09:21:07 IST" name="BeforeMethod" finished-at="2026-05-31T09:21:12 IST" duration-ms="4857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="deleteAddress()[pri:0, instance:com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot@f5958c9]" started-at="2026-05-31T09:21:12 IST" name="deleteAddress" finished-at="2026-05-31T09:21:16 IST" duration-ms="4516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAddress -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot@f5958c9]" started-at="2026-05-31T09:21:16 IST" name="AfterMethod" finished-at="2026-05-31T09:21:20 IST" duration-ms="3199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="AfterClass()[pri:0, instance:com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot@f5958c9]" started-at="2026-05-31T09:21:20 IST" name="AfterClass" finished-at="2026-05-31T09:21:22 IST" duration-ms="2217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterClass -->
+        <test-method is-config="true" signature="AfterTest()[pri:0, instance:com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot@f5958c9]" started-at="2026-05-31T09:21:22 IST" name="AfterTest" finished-at="2026-05-31T09:21:22 IST" duration-ms="278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterTest -->
+        <test-method is-config="true" signature="AfterSuite()[pri:0, instance:com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot@f5958c9]" started-at="2026-05-31T09:21:22 IST" name="AfterSuite" finished-at="2026-05-31T09:21:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterSuite -->
+      </class> <!-- com.DemoWebShop_TestScripts.TC002_VerifyUserAbleToDeleteAddressOrNot -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
