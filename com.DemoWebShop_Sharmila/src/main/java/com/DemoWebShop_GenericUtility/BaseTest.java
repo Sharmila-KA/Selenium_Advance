@@ -59,11 +59,11 @@ public class BaseTest {
 	public void BeforeClass() throws IOException
 	{
 		System.out.println("For launch browser---before");
-		String browser = fUtil.readDataFromPropertyFile("browser");
-		String url = fUtil.readDataFromPropertyFile("url");
+//		String browser = fUtil.readDataFromPropertyFile("browser");
+//		String url = fUtil.readDataFromPropertyFile("url");
 		
-//		String browser = System.getProperty("browser");
-//		String url = System.getProperty("url");
+		String browser = System.getProperty("browser");
+		String url = System.getProperty("url");
 		if(browser.equalsIgnoreCase("chrome"))
 		{
 			driver = new ChromeDriver();
