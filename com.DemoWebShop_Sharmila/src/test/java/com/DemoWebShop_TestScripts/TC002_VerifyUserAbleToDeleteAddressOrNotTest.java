@@ -13,6 +13,7 @@ public class TC002_VerifyUserAbleToDeleteAddressOrNotTest extends BaseTest {
 	@Test
 	public void deleteAddress() throws InterruptedException, IOException
 	{
+		System.out.println("delete Address");
 		webDriverUtility.javascriptScroll(driver, homePage.getAddressesLink());
 		homePage.getAddressesLink().click();
 		

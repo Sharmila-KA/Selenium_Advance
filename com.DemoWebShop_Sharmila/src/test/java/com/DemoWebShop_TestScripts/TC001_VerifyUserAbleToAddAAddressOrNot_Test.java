@@ -14,6 +14,7 @@ public class TC001_VerifyUserAbleToAddAAddressOrNot_Test extends BaseTest {
 	@Test
 	public void addAddress() throws IOException, InterruptedException
 	{
+		System.out.println("add Address");
 		webDriverUtility.javascriptScroll(driver, welcomePage.getAddressesLink());
 		welcomePage.getAddressesLink().click();
 		
